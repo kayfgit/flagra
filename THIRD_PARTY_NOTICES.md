@@ -1,6 +1,6 @@
 # Third-party software
 
-flagra itself is MIT licensed (see [LICENSE](LICENSE)). It ships with, or is built from, the following.
+flagra itself is licensed GPL-3.0-or-later (see [LICENSE](LICENSE)). It ships with, or is built from, the following.
 
 ## FFmpeg and x264 (bundled, GPL v2 or later)
 

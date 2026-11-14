@@ -237,5 +237,12 @@ hotkey → copy the last N s of the ring → remux to .mp4 (no re-encode)
 
 ## License
 
-flagra is MIT licensed ([LICENSE](LICENSE)). The ffmpeg it ships is GPL v2 or later; see
+Copyright (C) 2026 Kayf
+
+flagra is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See [LICENSE](LICENSE).
+
+The ffmpeg it ships is GPL v2 or later; see
 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for that and where its source is.
